@@ -1,1 +1,2 @@
 This is first class of Git.
+This is just for practice.
